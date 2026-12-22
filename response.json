@@ -1,0 +1,48 @@
+{
+  "data": {
+    "checkGroupReceipt": {
+      "outcome": "PROPOSE",
+      "rows": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "findings": [],
+      "edition": "PL-1",
+      "proposals": [
+        {
+          "group": 1,
+          "item": 1,
+          "applyMinor": "1000",
+          "remainingMinor": "9000",
+          "partial": true
+        },
+        {
+          "group": 1,
+          "item": 2,
+          "applyMinor": "2000",
+          "remainingMinor": "8000",
+          "partial": true
+        },
+        {
+          "group": 2,
+          "item": 3,
+          "applyMinor": "3000",
+          "remainingMinor": "7000",
+          "partial": true
+        },
+        {
+          "group": 2,
+          "item": 4,
+          "applyMinor": "4000",
+          "remainingMinor": "6000",
+          "partial": true
+        }
+      ],
+      "exceptions": [],
+      "differenceMinor": "0",
+      "outstandingMinor": "30000"
+    }
+  }
+}

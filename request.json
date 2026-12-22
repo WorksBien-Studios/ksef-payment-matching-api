@@ -1,0 +1,40 @@
+{
+  "query": "query Run($input: Request!) { checkGroupReceipt(input: $input) { outcome rows findings edition proposals { item group applyMinor remainingMinor partial } exceptions { item code } differenceMinor outstandingMinor } }",
+  "variables": {
+    "input": {
+      "amountMinor": "10000",
+      "currency": "PLN",
+      "complete": true,
+      "parts": [
+        {
+          "group": 1,
+          "item": 1,
+          "appliedMinor": "1000",
+          "openMinor": "10000",
+          "currency": "PLN"
+        },
+        {
+          "group": 1,
+          "item": 2,
+          "appliedMinor": "2000",
+          "openMinor": "10000",
+          "currency": "PLN"
+        },
+        {
+          "group": 2,
+          "item": 3,
+          "appliedMinor": "3000",
+          "openMinor": "10000",
+          "currency": "PLN"
+        },
+        {
+          "group": 2,
+          "item": 4,
+          "appliedMinor": "4000",
+          "openMinor": "10000",
+          "currency": "PLN"
+        }
+      ]
+    }
+  }
+}

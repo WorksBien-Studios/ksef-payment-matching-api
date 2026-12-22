@@ -1,0 +1,39 @@
+{
+  "info": {
+    "name": "KSeF Payment Matching API | WorksBien",
+    "description": "Paid call via RapidAPI. Configure RAPIDAPI_KEY in a private local environment. Check current pricing at https://rapidapi.com/WorksBienStudiosInc/api/match-ksef-group-payments/pricing",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "checkGroupReceipt (paid request)",
+      "request": {
+        "method": "POST",
+        "url": "https://match-ksef-group-payments.p.rapidapi.com/",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "X-RapidAPI-Host",
+            "value": "match-ksef-group-payments.p.rapidapi.com"
+          },
+          {
+            "key": "X-RapidAPI-Key",
+            "value": "{{RAPIDAPI_KEY}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"query\": \"query Run($input: Request!) { checkGroupReceipt(input: $input) { outcome rows findings edition proposals { item group applyMinor remainingMinor partial } exceptions { item code } differenceMinor outstandingMinor } }\",\n  \"variables\": {\n    \"input\": {\n      \"amountMinor\": \"10000\",\n      \"currency\": \"PLN\",\n      \"complete\": true,\n      \"parts\": [\n        {\n          \"group\": 1,\n          \"item\": 1,\n          \"appliedMinor\": \"1000\",\n          \"openMinor\": \"10000\",\n          \"currency\": \"PLN\"\n        },\n        {\n          \"group\": 1,\n          \"item\": 2,\n          \"appliedMinor\": \"2000\",\n          \"openMinor\": \"10000\",\n          \"currency\": \"PLN\"\n        },\n        {\n          \"group\": 2,\n          \"item\": 3,\n          \"appliedMinor\": \"3000\",\n          \"openMinor\": \"10000\",\n          \"currency\": \"PLN\"\n        },\n        {\n          \"group\": 2,\n          \"item\": 4,\n          \"appliedMinor\": \"4000\",\n          \"openMinor\": \"10000\",\n          \"currency\": \"PLN\"\n        }\n      ]\n    }\n  }\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    }
+  ]
+}
